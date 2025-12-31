@@ -32,8 +32,6 @@ L’intelligence artificielle repose sur **spaCy**, un framework NLP open-source
   - `PER` → personne
   - `LOC / GPE` → lieux
 
-👉 Le projet n’utilise **aucun LLM payant**, il est **100 % gratuit**.
-
 ---
 
 ## 🛠️ Stack technique
