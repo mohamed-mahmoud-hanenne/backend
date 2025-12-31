@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+python-multipart
+
+sqlalchemy
+psycopg[binary]
+
+pdfplumber
+pymupdf
+python-docx
+
+spacy
